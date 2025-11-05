@@ -1,0 +1,38 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Profile"
+        android:icon="@drawable/ic_profile" />
+
+    <group android:checkableBehavior="none">
+
+    <item
+        android:id="@+id/nav_User"
+        android:title="Users"
+        android:icon="@drawable/ic_staff" />
+    <item
+        android:id="@+id/nav_Booking"
+        android:title="Booking List"
+        android:icon="@drawable/booking" />
+    <item
+        android:id="@+id/nav_List"
+        android:title="Parking"
+        android:icon="@drawable/files" />
+    </group>
+    <item
+        android:id="@+id/nav_slots"
+        android:title="Parking Slots"
+        android:icon="@drawable/parkingslots" />
+    <item
+        android:id="@+id/nav_Map"
+        android:title="View Parking Areas"
+        android:icon="@drawable/map" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Logout"
+        android:icon="@drawable/ic_logout" />
+
+</menu>
